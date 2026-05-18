@@ -1,0 +1,710 @@
+================================================================================
+问题图片检测报告
+生成时间: 2025-07-02 13:34:25
+数据集路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train
+共发现 233 张问题图片
+================================================================================
+
+问题图片列表 (已按文件名排序):
+--------------------------------------------------------------------------------
+[1] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\瓢虫\瓢虫 (594).jpg
+    错误信息: Expected 'tf.Tensor(False, shape=(), dtype=bool)' to be true. Summarized data: b'Unable to decode bytes as JPEG, PNG, GIF, or BMP'
+--------------------------------------------------------------------------------
+[2] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\瓢虫\瓢虫 (603).jpg
+    错误信息: Expected 'tf.Tensor(False, shape=(), dtype=bool)' to be true. Summarized data: b'Unable to decode bytes as JPEG, PNG, GIF, or BMP'
+--------------------------------------------------------------------------------
+[3] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\瓢虫\瓢虫 (606).jpg
+    错误信息: Expected 'tf.Tensor(False, shape=(), dtype=bool)' to be true. Summarized data: b'Unable to decode bytes as JPEG, PNG, GIF, or BMP'
+--------------------------------------------------------------------------------
+[4] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\瓢虫\瓢虫 (614).jpg
+    错误信息: Expected 'tf.Tensor(False, shape=(), dtype=bool)' to be true. Summarized data: b'Unable to decode bytes as JPEG, PNG, GIF, or BMP'
+--------------------------------------------------------------------------------
+[5] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\瓢虫\瓢虫 (617).jpg
+    错误信息: Expected 'tf.Tensor(False, shape=(), dtype=bool)' to be true. Summarized data: b'Unable to decode bytes as JPEG, PNG, GIF, or BMP'
+--------------------------------------------------------------------------------
+[6] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\瓢虫\瓢虫 (675).jpg
+    错误信息: Expected 'tf.Tensor(False, shape=(), dtype=bool)' to be true. Summarized data: b'Unable to decode bytes as JPEG, PNG, GIF, or BMP'
+--------------------------------------------------------------------------------
+[7] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\瓢虫\瓢虫 (676).jpg
+    错误信息: Expected 'tf.Tensor(False, shape=(), dtype=bool)' to be true. Summarized data: b'Unable to decode bytes as JPEG, PNG, GIF, or BMP'
+--------------------------------------------------------------------------------
+[8] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\瓢虫\瓢虫 (679).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[9] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\瓢虫\瓢虫 (680).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[10] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蚂蚁\蚂蚁 (521).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[11] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蚂蚁\蚂蚁 (583).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[12] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蚂蚁\蚂蚁 (585).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[13] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蚂蚁\蚂蚁 (606).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[14] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蚂蚁\蚂蚁 (607).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[15] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蚂蚁\蚂蚁 (654).jpg
+    错误信息: Expected 'tf.Tensor(False, shape=(), dtype=bool)' to be true. Summarized data: b'Unable to decode bytes as JPEG, PNG, GIF, or BMP'
+--------------------------------------------------------------------------------
+[16] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蚂蚁\蚂蚁 (671).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[17] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蚂蚁\蚂蚁 (672).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[18] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蚂蚁\蚂蚁 (673).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[19] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蚂蚁\蚂蚁 (674).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[20] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蚂蚁\蚂蚁 (676).jpg
+    错误信息: Expected 'tf.Tensor(False, shape=(), dtype=bool)' to be true. Summarized data: b'Unable to decode bytes as JPEG, PNG, GIF, or BMP'
+--------------------------------------------------------------------------------
+[21] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蚂蚁\蚂蚁 (677).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[22] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蚂蚁\蚂蚁 (679).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[23] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蚂蚁\蚂蚁 (680).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[24] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蚂蚁\蚂蚁 (681).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[25] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蚂蚁\蚂蚁 (682).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[26] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蚂蚁\蚂蚁 (683).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[27] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蚂蚁\蚂蚁 (684).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[28] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蚂蚁\蚂蚁 (685).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[29] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蚂蚁\蚂蚁 (686).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[30] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蚂蚁\蚂蚁 (687).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[31] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蚂蚁\蚂蚁 (688).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[32] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蚂蚁\蚂蚁 (689).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[33] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蚂蚁\蚂蚁 (690).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[34] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蚂蚁\蚂蚁 (692).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[35] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蚂蚁\蚂蚁 (693).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[36] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蚂蚁\蚂蚁 (694).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[37] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蚂蚁\蚂蚁 (695).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[38] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蚂蚁\蚂蚁 (696).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[39] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜜蜂\蜜蜂· (283).jpg
+    错误信息: Expected 'tf.Tensor(False, shape=(), dtype=bool)' to be true. Summarized data: b'Unable to decode bytes as JPEG, PNG, GIF, or BMP'
+--------------------------------------------------------------------------------
+[40] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜜蜂\蜜蜂· (285).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[41] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜜蜂\蜜蜂· (286).jpg
+    错误信息: Expected 'tf.Tensor(False, shape=(), dtype=bool)' to be true. Summarized data: b'Unable to decode bytes as JPEG, PNG, GIF, or BMP'
+--------------------------------------------------------------------------------
+[42] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜜蜂\蜜蜂· (307).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[43] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜜蜂\蜜蜂· (314).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[44] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜜蜂\蜜蜂· (315).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[45] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜜蜂\蜜蜂· (320).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[46] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜜蜂\蜜蜂· (322).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[47] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜜蜂\蜜蜂· (326).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[48] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜜蜂\蜜蜂· (327).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[49] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜜蜂\蜜蜂· (328).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[50] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜜蜂\蜜蜂· (329).jpg
+    错误信息: Expected 'tf.Tensor(False, shape=(), dtype=bool)' to be true. Summarized data: b'Unable to decode bytes as JPEG, PNG, GIF, or BMP'
+--------------------------------------------------------------------------------
+[51] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜜蜂\蜜蜂· (335).jpg
+    错误信息: Expected 'tf.Tensor(False, shape=(), dtype=bool)' to be true. Summarized data: b'Unable to decode bytes as JPEG, PNG, GIF, or BMP'
+--------------------------------------------------------------------------------
+[52] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜜蜂\蜜蜂· (340).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[53] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜜蜂\蜜蜂· (342).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[54] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜜蜂\蜜蜂· (343).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[55] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜜蜂\蜜蜂· (344).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[56] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜜蜂\蜜蜂· (345).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[57] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜜蜂\蜜蜂· (346).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[58] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜜蜂\蜜蜂· (347).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[59] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜜蜂\蜜蜂· (348).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[60] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜜蜂\蜜蜂· (353).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[61] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜜蜂\蜜蜂· (355).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[62] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜜蜂\蜜蜂· (356).jpg
+    错误信息: Expected 'tf.Tensor(False, shape=(), dtype=bool)' to be true. Summarized data: b'Unable to decode bytes as JPEG, PNG, GIF, or BMP'
+--------------------------------------------------------------------------------
+[63] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜜蜂\蜜蜂· (376).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[64] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜜蜂\蜜蜂· (377).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[65] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜜蜂\蜜蜂· (424).jpg
+    错误信息: Expected 'tf.Tensor(False, shape=(), dtype=bool)' to be true. Summarized data: b'Unable to decode bytes as JPEG, PNG, GIF, or BMP'
+--------------------------------------------------------------------------------
+[66] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜜蜂\蜜蜂· (435).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[67] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜜蜂\蜜蜂· (436).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[68] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜜蜂\蜜蜂· (439).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[69] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜜蜂\蜜蜂· (440).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[70] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜜蜂\蜜蜂· (441).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[71] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜜蜂\蜜蜂· (443).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[72] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜜蜂\蜜蜂· (444).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[73] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜜蜂\蜜蜂· (447).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[74] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜜蜂\蜜蜂· (448).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[75] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜜蜂\蜜蜂· (449).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[76] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜜蜂\蜜蜂· (450).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[77] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜜蜂\蜜蜂· (451).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[78] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜜蜂\蜜蜂· (452).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[79] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜜蜂\蜜蜂· (453).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[80] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜜蜂\蜜蜂· (455).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[81] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜜蜂\蜜蜂· (456).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[82] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜜蜂\蜜蜂· (457).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[83] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜜蜂\蜜蜂· (459).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[84] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜜蜂\蜜蜂· (460).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[85] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜜蜂\蜜蜂· (462).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[86] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜜蜂\蜜蜂· (464).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[87] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜜蜂\蜜蜂· (465).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[88] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (9).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[89] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (51).jpg
+    错误信息: Expected 'tf.Tensor(False, shape=(), dtype=bool)' to be true. Summarized data: b'Unable to decode bytes as JPEG, PNG, GIF, or BMP'
+--------------------------------------------------------------------------------
+[90] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (53).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[91] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (54).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[92] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (55).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[93] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (56).jpg
+    错误信息: Expected 'tf.Tensor(False, shape=(), dtype=bool)' to be true. Summarized data: b'Unable to decode bytes as JPEG, PNG, GIF, or BMP'
+--------------------------------------------------------------------------------
+[94] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (57).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[95] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (58).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[96] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (61).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[97] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (62).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[98] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (63).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[99] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (64).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[100] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (65).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[101] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (66).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[102] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (68).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[103] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (69).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[104] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (70).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[105] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (71).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[106] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (72).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[107] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (73).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[108] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (74).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[109] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (75).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[110] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (76).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[111] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (77).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[112] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (78).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[113] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (79).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[114] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (80).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[115] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (82).jpg
+    错误信息: Expected 'tf.Tensor(False, shape=(), dtype=bool)' to be true. Summarized data: b'Unable to decode bytes as JPEG, PNG, GIF, or BMP'
+--------------------------------------------------------------------------------
+[116] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (83).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[117] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (84).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[118] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (86).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[119] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (87).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[120] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (88).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[121] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (89).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[122] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (90).jpg
+    错误信息: Expected 'tf.Tensor(False, shape=(), dtype=bool)' to be true. Summarized data: b'Unable to decode bytes as JPEG, PNG, GIF, or BMP'
+--------------------------------------------------------------------------------
+[123] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (92).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[124] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (93).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[125] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (95).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[126] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (96).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[127] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (97).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[128] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (98).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[129] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (99).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[130] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (100).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[131] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (101).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[132] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (103).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[133] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (104).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[134] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (105).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[135] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (106).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[136] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (107).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[137] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (108).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[138] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (109).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[139] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (110).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[140] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (111).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[141] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (112).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[142] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (113).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[143] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (114).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[144] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (115).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[145] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (116).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[146] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (117).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[147] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (118).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[148] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (119).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[149] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (120).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[150] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (121).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[151] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (122).jpg
+    错误信息: Expected 'tf.Tensor(False, shape=(), dtype=bool)' to be true. Summarized data: b'Unable to decode bytes as JPEG, PNG, GIF, or BMP'
+--------------------------------------------------------------------------------
+[152] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (123).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[153] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (124).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[154] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (125).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[155] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (126).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[156] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (127).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[157] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (128).jpg
+    错误信息: Expected 'tf.Tensor(False, shape=(), dtype=bool)' to be true. Summarized data: b'Unable to decode bytes as JPEG, PNG, GIF, or BMP'
+--------------------------------------------------------------------------------
+[158] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (130).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[159] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (131).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[160] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (132).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[161] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (133).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[162] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (136).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[163] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (138).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[164] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (139).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[165] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (140).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[166] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (141).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[167] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (142).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[168] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (143).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[169] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (144).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[170] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (287).jpg
+    错误信息: Expected 'tf.Tensor(False, shape=(), dtype=bool)' to be true. Summarized data: b'Unable to decode bytes as JPEG, PNG, GIF, or BMP'
+--------------------------------------------------------------------------------
+[171] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (291).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[172] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (309).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[173] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (323).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[174] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (340).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[175] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (346).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[176] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (348).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[177] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (350).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[178] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (353).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[179] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (355).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[180] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (356).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[181] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (357).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[182] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (362).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[183] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (363).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[184] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (366).jpg
+    错误信息: 无效的图片尺寸: (1, 15, 155, 3)
+--------------------------------------------------------------------------------
+[185] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (369).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[186] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (370).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[187] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (376).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[188] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (377).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[189] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (380).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[190] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (381).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[191] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (382).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[192] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (383).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[193] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (386).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[194] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (387).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[195] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (388).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[196] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蜻蜓\蜻蜓 (394).jpg
+    错误信息: Expected 'tf.Tensor(False, shape=(), dtype=bool)' to be true. Summarized data: b'Unable to decode bytes as JPEG, PNG, GIF, or BMP'
+--------------------------------------------------------------------------------
+[197] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蝉\蝉 (599).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[198] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蝉\蝉 (600).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[199] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蝉\蝉 (614).jpg
+    错误信息: Expected 'tf.Tensor(False, shape=(), dtype=bool)' to be true. Summarized data: b'Unable to decode bytes as JPEG, PNG, GIF, or BMP'
+--------------------------------------------------------------------------------
+[200] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蝉\蝉 (625).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[201] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蝉\蝉 (626).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[202] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蝉\蝉 (636).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[203] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蝉\蝉 (658).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[204] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蝉\蝉 (665).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[205] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蝉\蝉 (691).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[206] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蝉\蝉 (694).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[207] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蝗虫\蝗虫 (314).jpg
+    错误信息: Expected 'tf.Tensor(False, shape=(), dtype=bool)' to be true. Summarized data: b'Unable to decode bytes as JPEG, PNG, GIF, or BMP'
+--------------------------------------------------------------------------------
+[208] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蝗虫\蝗虫 (337).jpg
+    错误信息: 无效的图片尺寸: (58, 360, 640, 3)
+--------------------------------------------------------------------------------
+[209] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蝗虫\蝗虫 (351).jpg
+    错误信息: Expected 'tf.Tensor(False, shape=(), dtype=bool)' to be true. Summarized data: b'Unable to decode bytes as JPEG, PNG, GIF, or BMP'
+--------------------------------------------------------------------------------
+[210] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蝗虫\蝗虫 (418).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[211] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蝗虫\蝗虫 (423).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[212] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蝴蝶\蝴蝶 (240).jpg
+    错误信息: 无效的图片尺寸: (67, 360, 640, 3)
+--------------------------------------------------------------------------------
+[213] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蝴蝶\蝴蝶 (252).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[214] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蝴蝶\蝴蝶 (253).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[215] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蝴蝶\蝴蝶 (255).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[216] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蝴蝶\蝴蝶 (263).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[217] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蝴蝶\蝴蝶 (267).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[218] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蝴蝶\蝴蝶 (279).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[219] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蝴蝶\蝴蝶 (286).jpg
+    错误信息: Expected 'tf.Tensor(False, shape=(), dtype=bool)' to be true. Summarized data: b'Unable to decode bytes as JPEG, PNG, GIF, or BMP'
+--------------------------------------------------------------------------------
+[220] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蝴蝶\蝴蝶 (287).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[221] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蝴蝶\蝴蝶 (299).jpg
+    错误信息: 无效的图片尺寸: (16, 360, 640, 3)
+--------------------------------------------------------------------------------
+[222] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蝴蝶\蝴蝶 (300).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[223] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蝴蝶\蝴蝶 (304).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[224] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蝴蝶\蝴蝶 (311).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[225] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蝴蝶\蝴蝶 (313).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[226] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蝴蝶\蝴蝶 (329).jpg
+    错误信息: 无效的图片尺寸: (1, 310, 300, 3)
+--------------------------------------------------------------------------------
+[227] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蝴蝶\蝴蝶 (348).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[228] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蝴蝶\蝴蝶 (356).jpg
+    错误信息: 无效的图片尺寸: (15, 360, 640, 3)
+--------------------------------------------------------------------------------
+[229] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蝴蝶\蝴蝶 (361).jpg
+    错误信息: 无效的图片尺寸: (66, 360, 640, 3)
+--------------------------------------------------------------------------------
+[230] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蝴蝶\蝴蝶 (402).jpg
+    错误信息: Expected 'tf.Tensor(False, shape=(), dtype=bool)' to be true. Summarized data: b'Unable to decode bytes as JPEG, PNG, GIF, or BMP'
+--------------------------------------------------------------------------------
+[231] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蝴蝶\蝴蝶 (410).jpg
+    错误信息: Expected 'tf.Tensor(False, shape=(), dtype=bool)' to be true. Summarized data: b'Unable to decode bytes as JPEG, PNG, GIF, or BMP'
+--------------------------------------------------------------------------------
+[232] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蝴蝶\蝴蝶 (414).jpg
+    错误信息: 无效的图片尺寸: (1, 8, 4, 3)
+--------------------------------------------------------------------------------
+[233] 文件路径: D:\guoshu\vegetables_tf2.3-master-cnn\data\split_data\train\蝴蝶\蝴蝶 (437).jpg
+    错误信息: 无效的图片尺寸: (1, 310, 300, 3)
+--------------------------------------------------------------------------------
+
+报告结束
